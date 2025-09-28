@@ -16,16 +16,16 @@ All implementation are written in form of functions and can be called directly.
 ##### 3. Linear Systems: Direct Method
 * **Ax=b**, A is diagonal matrix(diag_solver) &#x2611;
 * Forward Substitution Method(fs_method) &#x2611;
-* Backward Substitution Method(bs_method)
-* Gauss Elimination Method(ge_method)
-* Gauss Elimination with Partial Pivoting(gewpp_method)
-* Gauss Jordan Method(gj_method)
-* LU Decompositon(Doolittle's Factorisation)(doo_method)
-* LU Decompositon(Cholesky Method)(chol_method)
+* Backward Substitution Method(bs_method) &#x2611;
+* Gauss Elimination Method(ge_method) &#x2611;
+* Gauss Elimination with Partial Pivoting(gewpp_method) &#x2611;
+* Gauss Jordan Method(gj_method) &#x2611;
+* LU Decompositon(Doolittle's Factorisation)(doo_method) &#x2611;
+* LU Decompositon(Cholesky Method)(chol_method) &#x2611;
 
 ##### 4. Linear Systems: Iterative Method
-* Gauss-Jacobi Method(gjacob_method)
-* Gauss-Seidel Method(gseidel_method)
+* Gauss-Jacobi Method(gjacob_method) &#x2611;
+* Gauss-Seidel Method(gseidel_method) &#x2611;
 
 ##### 5. Interpolation
 * Lagrange Polynomial(lagrange_inter) &#x2611;
